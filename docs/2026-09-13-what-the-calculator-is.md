@@ -11,9 +11,9 @@ from the public, and the only one that has measured and published its own primin
 Its one real weakness is the sample; its undated question and its wide outcome
 are design positions, and by 2026, with the first two links already visible in
 the exhibits, the undated question is the better-framed one.
-Three things are missing that the literature makes visible: a sentence on the
-single-system assumption, one theory exhibit per link, and an About page that
-explains the chain.
+Three things are missing that the literature makes visible: plural wording for
+the second and third links (done 6 December 2026, see §4), one theory exhibit per
+link, and an About page that explains the chain.
 
 ---
 
@@ -84,11 +84,18 @@ this one say why not to build around it yet.
 
 ## 4. Still missing
 
-- **The single-system assumption.** The chain treats "AI" as one system whose
-  dangerous behaviour either escalates or is contained. Dung's multipolar world,
-  many systems and none dominant, is a survival route the sliders cannot express.
-  Whether it needs a slider or a sentence is open; that it is assumed should be
-  said somewhere a visitor reads.
+- **The single-system wording.** *Corrected 6 December 2026.* The chain was
+  never meant to treat "AI" as one system. The first link already read "at least
+  one deployable model or toolchain", and the author's assumption is many kinds of
+  AI, harnesses and models alike. The second and third links, though, were worded
+  in the singular ("such a system", "it is misaligned"), which left a visitor to
+  guess whether the second link meant one system or any of many, two readings
+  that give very different numbers. The answer to "a slider or a sentence?" was
+  neither: the links now read "at least one of them behaves dangerously" and
+  "despite whatever other systems and people do to contain it", so Dung's
+  multipolar survival route, many systems checking each other, belongs to the
+  third link. Rows before the change saw the singular wording; `page_version`
+  says which.
 - **One theory exhibit per link.** The second link has incidents and no argument.
   Turner or Ngo would give it one; Kovarik, as a stated limit, would serve the
   third. The exhibits file's sourcing rule accommodates papers.
@@ -101,7 +108,7 @@ this one say why not to build around it yet.
 
 A public, per-link elicitation of the probability that AI causes a global
 catastrophe. Visitors set three conditional probabilities, powerful AI arrives,
-it behaves dangerously, that becomes a catastrophe, and the product is their
+at least one such system behaves dangerously, that becomes a catastrophe, and the product is their
 number. A quiz proposes a starting point from what they know, the page records
 that proposal and whether they moved it, and an expert path is gated by a
 vocabulary check with decoys. Submissions are signed per browser. An evidence page

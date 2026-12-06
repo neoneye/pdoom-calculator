@@ -43,8 +43,8 @@ Gaps / potential future questions:
       <h1>P(doom) Calculator</h1>
       <p class="description">Probability that AI causes a global catastrophe.</p>
       <p class="description page-header__intro">
-        Set three probabilities, that powerful AI arrives, that it then behaves dangerously,
-        and that the danger then becomes a global catastrophe, and the calculator multiplies
+        Set three probabilities, that powerful AI arrives, that at least one such system then behaves
+        dangerously, and that the danger then becomes a global catastrophe, and the calculator multiplies
         them into your P(doom). A short quiz proposes a starting point from what you already know.
       </p>
     </header>
@@ -259,13 +259,13 @@ Gaps / potential future questions:
       {
         key: 'dangerousBehavior',
         label: 'P(dangerous behavior | powerful AI)',
-        explanation: 'Given such a system exists, what is the chance it is misaligned with human values?',
+        explanation: 'Given such systems exist, what is the chance that at least one of them behaves dangerously?',
         defaults: { lower: 0.4, upper: 0.6 }
       },
       {
         key: 'globalCatastrophe',
         label: 'P(global catastrophe | dangerous behavior)',
-        explanation: 'Probability that misalignment leads to an unrecoverable global catastrophe.',
+        explanation: 'Probability that this dangerous behavior becomes an unrecoverable global catastrophe, despite whatever other systems and people do to contain it.',
         defaults: { lower: 0.4, upper: 0.6 }
       }
     ];

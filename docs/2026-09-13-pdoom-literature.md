@@ -188,9 +188,12 @@ routes to doom it names, gives a lower bound. The truth is between them.
 **To the calculator.** Two things. The bounds argument says the calculator's chain,
 being a chain, is a lower-bound instrument by construction, and its visitors'
 numbers should be read that way. And the multipolar story is a survival route the
-three sliders cannot express: they treat "AI" as one system whose dangerous
-behaviour either escalates or is contained. A world of many systems checking each
-other has no slider.
+three sliders seemed not to express: worded in the singular, they read as if "AI"
+were one system whose dangerous behaviour either escalates or is contained. A world
+of many systems checking each other had no slider. *(6 December 2026: the chain
+was meant plurally from the start, and the second and third links now say so;
+the multipolar route sits in the third link, "despite whatever other systems and
+people do to contain it". See [what the calculator is](2026-09-13-what-the-calculator-is.md) §4.)*
 
 ### Dung (2025), The Argument for Near-Term Human Disempowerment Through AI
 [AI & Society](https://doi.org/10.1007/s00146-024-01930-2)
@@ -372,6 +375,8 @@ link; the exhibits document incidents and cite nothing from Turner, Cohen or Ngo
 - **The multipolar objection is real.** Three sliders cannot express a world of
   many systems. Whether that needs a fourth slider or a sentence is a design
   question; that the chain assumes a single system should at least be said.
+  *(6 December 2026: neither. The chain never assumed one system; links two and
+  three are now worded in the plural.)*
 - **Lohn's two questions** are the smallest change that would make the ± band mean
   something elicited rather than assigned: evidence for, evidence against, per
   link. The same caution as every other proposed quiz change applies.
