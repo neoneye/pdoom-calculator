@@ -216,15 +216,20 @@
   source3:
     label: Clay Mathematics Institute, Millennium Prize Problems Update (4 December 2026)
     url: https://www.claymath.org/news/millennium-prize-problems-update/
+  source4:
+    label: Andrew Sutherland, verification report for the Lean proof (MIT)
+    url: https://math.mit.edu/~drew/grh/
   limits: >
     Checked by machine, not yet understood or adjudicated. Alpöge says he is presenting
     "a complete argument before having mastered" much of its mathematics; the Clay
     Institute calls the road to "rigorous human understanding" arduous and has made no
-    ruling. The certification covers the Riemann hypothesis as stated in Mathlib, not
-    the generalisation Alpöge also claims. A human expert chose the problem and
-    steered, and the note does not name the model or the compute used. As with the
-    other mathematics exhibits, a proof is output a machine can check; most valuable
-    work is not.
+    ruling. The Lean FRO certified only the Riemann hypothesis as stated in Mathlib;
+    Andrew Sutherland's independent checks also passed the generalisation for
+    Dirichlet L-functions, but wider forms, such as for Hecke or automorphic
+    L-functions, were not among the statements checked. A human expert chose the
+    problem and steered, and the note does not name the model or the compute used.
+    As with the other mathematics exhibits, a proof is output a machine can check;
+    most valuable work is not.
 
 # --------------------------------------------------------- dangerous behavior
 
