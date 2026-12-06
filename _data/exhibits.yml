@@ -27,6 +27,7 @@
 
 - id: claude-riemann-zeta
   link: powerfulAi
+  era: historical
   title: A larger proven share of zeta zeros on the critical line
   date: 2026-08
   what: >
