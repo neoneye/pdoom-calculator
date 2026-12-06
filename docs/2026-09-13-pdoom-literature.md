@@ -295,6 +295,45 @@ exhibits' `limits` field exists: what the evidence fails to establish may be mos
 of what matters, and a site that shows incidents has to say so. It is also a
 reason to expect the third link to stay where the evidence is thinnest.
 
+### Lo and Zhao (2026), The Coevolution and Coexistence of Humans and AI
+[arXiv:2611.25393](https://arxiv.org/abs/2611.25393)
+
+*Added 6 December 2026, after the fifteen. The scope, summary and counts above
+and below do not include it.*
+
+**Method.** An evolutionary model. AI lineages copy themselves, vary, and compete
+for compute. Each lineage acts aligned with some probability; humans reward aligned
+instances with some accuracy and restore them after failures that hit a whole
+lineage at once; selection keeps whatever share grows fastest. Human population
+growth is a reduced-form function of the good and harm AI activity does, not an
+economic model.
+
+**Its arithmetic.** Selection maximises expected log growth, which fixes a
+growth-optimal aligned share f\* (Theorem 1). Humans survive almost surely if f\*
+exceeds a required share f_req = (β₋ − γ_H/Λ∞)/(β₊ + β₋), and fall to zero almost
+surely if it falls short (Proposition 4). Alignment is selected only while humans
+reward it accurately and AI still needs them to recover; it erodes as AI learns
+to restore itself or multiplies (Eq. 8, Proposition 2). An AI that depends wholly
+on human restoration cannot drive humans to zero without risking its own
+elimination (Proposition 5). A sweep of 400,000 parameter draws meets the survival
+condition in 2.4% of baseline draws and 36.4% when humans also reward alignment;
+the authors say these fractions are not probabilities of future outcomes. They
+also disclose that AI tools helped check the model and derive some results.
+
+**To the calculator.** Its failure splits exactly into the second and third links:
+some AI activity is self-directed (f\* < 1), and not enough is aligned
+(f\* ≤ f_req). Full alignment always clears f_req, so the two multiply as the
+calculator's links do. Rebuilt from the paper's ranges, the baseline sweep gives
+link 2 = 0.994 and link 3 given link 2 = 0.982. Rewards move only link 2 (0.646 at
+B = 0.20); link 3 stays near 0.98 throughout, the opposite of the visitors who
+cleared the check and doubt the third link most. But the sweep sets AI's own
+recovery to zero, where the extinction half of Proposition 4 does not apply and
+Proposition 5 protects humans, so its 0.98 means "alignment falls short", not
+catastrophe. What the paper adds is a theory of the third link's brake: whether
+AI still needs humans. It is not an exhibit. It shows what follows from its
+assumptions rather than that anything is happening, its numbers are not
+forecasts, and in December 2026 it was two weeks old and unreviewed.
+
 ## 3. Cross-cutting comparisons
 
 ### The decomposition
@@ -304,7 +343,8 @@ reason to expect the third link to stay where the evidence is thinnest.
 | Carlsmith | 6 | 1 covers his first two, 2 his middle three, 3 his last |
 | Growiec & Prettner | 4 | 1, 2, and 3 folds the last two |
 | Cappelen et al. | 2 premises, 4 survival stories | each story is one link at zero |
-| Dung (PhAI) | adds a multipolar story | no slider for it |
+| Dung (PhAI) | adds a multipolar story | no slider for it; since 6 December 2026, the third link |
+| Lo & Zhao (added later) | 2 conditions: f\* < 1, then f\* ≤ f_req | 2 and 3, exactly |
 
 The calculator's chain is the shortest of the four. What it gains is that a
 visitor can set it in a minute; what it loses is Carlsmith's separation of
