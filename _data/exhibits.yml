@@ -189,6 +189,43 @@
     and five-month comparison depend on additional assumptions; the quoted posts
     convey concern, not independent measurements or a consensus forecast.
 
+- id: alpoge-riemann-hypothesis
+  link: powerfulAi
+  title: "The Riemann hypothesis, proved with Claude: machine-checked, not yet understood"
+  date: 2026-11
+  what: >
+    On 20 November 2026 Levent Alpöge, a mathematician at Anthropic, announced that,
+    "working with Claude", he had found a proof of the Riemann hypothesis, the
+    Millennium Prize problem on the zeros of the zeta function, and that the method
+    extends to the Generalized Riemann Hypothesis. He released no paper, only a Lean
+    formalization of about 17 million lines. The next day the Lean FRO and the Mathlib
+    Initiative certified "that both the statement and the proof of the Riemann
+    Hypothesis are correct": two tools confirmed the theorem is exactly Mathlib's
+    statement, and the exported proof passed Lean's kernel and several independent
+    checkers. Alpöge had prepared for this problem since his student days. He says he
+    steered the work to the right analogue of a toy setting, after which "Claude far
+    outpaced me near the finish line", and that he has "little mastery" of the
+    higher-rank automorphic forms the argument relies on. His note's timeline runs
+    from 6 October to 16 November: about six weeks.
+  source:
+    label: Levent Alpöge, announcement note (PDF), 20 November 2026
+    url: https://alpo.ge/remark.pdf
+  source2:
+    label: Lean FRO and Mathlib Initiative, Lean verification of the Riemann Hypothesis
+    url: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+  source3:
+    label: Clay Mathematics Institute, Millennium Prize Problems Update (4 December 2026)
+    url: https://www.claymath.org/news/millennium-prize-problems-update/
+  limits: >
+    Checked by machine, not yet understood or adjudicated. Alpöge says he is presenting
+    "a complete argument before having mastered" much of its mathematics; the Clay
+    Institute calls the road to "rigorous human understanding" arduous and has made no
+    ruling. The certification covers the Riemann hypothesis as stated in Mathlib, not
+    the generalisation Alpöge also claims. A human expert chose the problem and
+    steered, and the note does not name the model or the compute used. As with the
+    other mathematics exhibits, a proof is output a machine can check; most valuable
+    work is not.
+
 # --------------------------------------------------------- dangerous behavior
 
 - id: openai-hugging-face-intrusion
