@@ -223,7 +223,8 @@
     Checked by machine, not yet understood or adjudicated. Alpöge says he is presenting
     "a complete argument before having mastered" much of its mathematics; the Clay
     Institute calls the road to "rigorous human understanding" arduous and has made no
-    ruling. The Lean FRO certified only the Riemann hypothesis as stated in Mathlib;
+    ruling. The Lean FRO and the Mathlib Initiative certified only the Riemann
+    hypothesis as stated in Mathlib;
     Andrew Sutherland's independent checks also passed the generalisation for
     Dirichlet L-functions, but wider forms, such as for Hecke or automorphic
     L-functions, were not among the statements checked. A human expert chose the
