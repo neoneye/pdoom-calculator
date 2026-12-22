@@ -95,13 +95,24 @@ QUIZ_LEVELS = ("beginner", "medium", "expert")
 # before an option existed never had the chance to tick it, so it is excluded from
 # that option's denominator. Refresh after adding a title with:
 #   git log --format=%ad --date=short -S'<option-id>' -- index.html | tail -1
+# A bare date leaves out the whole of that day, since the edit may have landed after
+# the submission. When people did submit that day, give the minute in UTC instead, as
+# "2026-11-19T14:57", and only what came before it is left out.
 OPTION_ADDED = {
     "entertainment-ironman": "2026-06-17",
     "entertainment-eagle-eye": "2026-08-18",
     "entertainment-dont-look-up": "2026-09-12",
     "entertainment-idiocracy": "2026-09-12",
-    "expert-research-organisations-metr": "2026-11-19",
+    "expert-research-organisations-metr": "2026-11-19T14:57",
 }
+
+
+def option_shown(oid, submitted_at):
+    """Whether the page listed this option when the row was submitted (see OPTION_ADDED)."""
+    added = OPTION_ADDED.get(oid)
+    return added is None or submitted_at[:len(added)] > added
+
+
 
 # Knowledge-check terms change too. A term added later was never shown to earlier
 # takers, and a retired term was shown to them but is no longer on the page, so each
@@ -123,6 +134,9 @@ TERM_LIST_BY_VERSION = {v: "current" for v in (
     # 15 Oct - 11 Nov 2026: reports, the beginner "shut down" wording, the midpoint
     # knob and the METR exhibit. None touched the term list (git diff e93a5e3 996bae8).
     "4a39f77", "25e0c03", "1ea27bd", "996bae8",
+    # 19 Nov - 6 Dec 2026: slider gestures and visit origin, the METR name, exhibit and
+    # slider wording. None touched the term list (git diff 996bae8 837b1fd -- index.html).
+    "9ab1d91", "63bea5e", "837b1fd",
 )}
 # name -> {"added": [ids not in that list], "retired": [(id, label, aiRelated)] present then}
 TERM_LIST_DIFFS = {"current": {"added": [], "retired": []}}
@@ -246,12 +260,11 @@ def calibration_for(s, options_by_question):
     flow = s.get("quiz_flow_id")
     if flow not in QUIZ_LEVELS:
         return None
-    date = s["submitted_at"][:10]
     answers = {a["question_id"]: a for a in s.get("quiz_answers") or []}
 
     def ratio(qid):
         opts = options_by_question.get(qid, [])
-        shown = [o for o in opts if OPTION_ADDED.get(o) is None or date > OPTION_ADDED[o]]
+        shown = [o for o in opts if option_shown(o, s["submitted_at"])]
         a = answers.get(qid)
         picked = len(a.get("values") or []) if a else 0
         return picked / len(shown) if shown else 0.0
@@ -468,10 +481,7 @@ def option_counts(submissions, options, question_id):
     answers = beginner_answers(submissions, question_id)
     titles = []
     for oid, label in options:
-        added = OPTION_ADDED.get(oid)
-        # same-day submissions are ambiguous (the edit may have landed after them),
-        # so an option only counts for respondents who submitted strictly later
-        eligible = [a for a in answers if added is None or a[0] > added]
+        eligible = [a for a in answers if option_shown(oid, a[2]["submitted_at"])]
         titles.append({
             "id": oid,
             "label": label,
@@ -767,9 +777,8 @@ def expert_breakdown(submissions, index_html):
             "none": sum(1 for t in ticked if t == 0),
         })
     def names_shown(s):
-        """How many names the page listed on this row's day (see OPTION_ADDED)."""
-        day = s["submitted_at"][:10]
-        return sum(1 for oid in name_options if OPTION_ADDED.get(oid) is None or day > OPTION_ADDED[oid])
+        """How many names the page listed when this row was submitted."""
+        return sum(1 for oid in name_options if option_shown(oid, s["submitted_at"]))
 
     people = []
     for s in experts:
@@ -1241,11 +1250,10 @@ def question_breakdown(submissions, index_html):
                 tot = totals[q["flow"]].setdefault(id(s), [0, 0])
                 tot[0] += len(ticked)
                 tot[1] += sum(1 for oid in option_ids
-                              if OPTION_ADDED.get(oid) is None or s["submitted_at"][:10] > OPTION_ADDED[oid])
+                              if option_shown(oid, s["submitted_at"]))
             options = []
             for oid, label in q["options"]:
-                added = OPTION_ADDED.get(oid)
-                eligible = [(s, a) for s, a in answers if added is None or s["submitted_at"][:10] > added]
+                eligible = [(s, a) for s, a in answers if option_shown(oid, s["submitted_at"])]
                 options.append({"id": oid, "label": label,
                                 "n": sum(1 for _, a in eligible if oid in (a.get("values") or [])),
                                 "of": len(eligible)})
