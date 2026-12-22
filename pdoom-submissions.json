@@ -1,27 +1,27 @@
 {
   "source": "https://github.com/neoneye/pdoom-calculator",
-  "exported_at": "2026-11-19T12:03:50.840Z",
+  "exported_at": "2026-12-22T02:14:52.521Z",
   "summary": {
-    "total_submissions": 477,
-    "average_pdoom": 0.4464968817846691,
+    "total_submissions": 500,
+    "average_pdoom": 0.4451832270829319,
     "factors": [
       {
         "label": "P(powerful AI)",
-        "average_lower": 0.4264684885986619,
-        "average_midpoint": 0.790546579628071,
-        "average_upper": 0.933202419306074
+        "average_lower": 0.4258732644531859,
+        "average_midpoint": 0.7943884895929005,
+        "average_upper": 0.9356467310952756
       },
       {
         "label": "P(dangerous behavior | powerful AI)",
-        "average_lower": 0.3416235984691621,
-        "average_midpoint": 0.7309639849725543,
-        "average_upper": 0.9275640566748894
+        "average_lower": 0.33757610026306206,
+        "average_midpoint": 0.7280204108842238,
+        "average_upper": 0.926518277573125
       },
       {
         "label": "P(global catastrophe | dangerous behavior)",
-        "average_lower": 0.3163159737440148,
-        "average_midpoint": 0.6744885632799433,
-        "average_upper": 0.8844204977196509
+        "average_lower": 0.317651830471086,
+        "average_midpoint": 0.6748545603646853,
+        "average_upper": 0.8841109659662196
       }
     ]
   },
@@ -42340,6 +42340,2511 @@
         "midpoint": 69,
         "applied_at": "2026-11-19T04:03:24.918Z",
         "per_factor": 88.4
+      }
+    },
+    {
+      "submitted_at": "2026-11-19T14:49:42.605+00:00",
+      "summary": {
+        "p10": 0.11533818864150833,
+        "p90": 0.6557660069120771,
+        "lower": 0,
+        "upper": 0.951,
+        "midpoint": 0.6722213759999998
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.98,
+          "midpoint": 0.8759999999999999
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.8009999999999999,
+          "upper": 0.951,
+          "spread": 0.075,
+          "midpoint": 0.8759999999999999
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.29599999999999993,
+          "upper": 1,
+          "spread": 0.58,
+          "midpoint": 0.8759999999999999
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-ex-machina",
+            "entertainment-trumanshow"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-protein-folding",
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-impossible",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:bMLm7Lk86LfZmM-v_tgqgsg8QXKfJnxmhkdE_3KgIYtYRfcIZm5p6w37VmFZ_I3IxpE763jE9wd1ZKEKW6KuNg",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:bMLm7Lk86LfZmM-v_tgqgsg8QXKfJnxmhkdE_3KgIYtYRfcIZm5p6w37VmFZ_I3IxpE763jE9wd1ZKEKW6KuNg|n=1|t=2026-11-19T14:49:42.605Z|m=0.6722213759999998|lo=0|hi=0.951|p10=0.11533818864150833|p90=0.6557660069120771|f=0.8759999999999999:0.98,0.8759999999999999:0.075,0.8759999999999999:0.58|q=beginner|g=",
+      "signature": "97VeLoFkvOtt-Y0oQUvFQVRigOkQNEKf7BPgIl7qWTV9XYKd3dhQn-bMlH_U0KQjgzMADgJVC23J6Rc2rm_R_Q",
+      "page_version": "b64264b5be5d8e028f58bb48b37996d6b367e96f",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 58,
+        "midpoint": 67.3,
+        "applied_at": "2026-11-19T14:49:27.873Z",
+        "per_factor": 87.6
+      }
+    },
+    {
+      "submitted_at": "2026-11-19T15:07:09.066+00:00",
+      "summary": {
+        "p10": 0.01924386084186393,
+        "p90": 0.2665063477273338,
+        "lower": 0,
+        "upper": 0.8057308626427994,
+        "midpoint": 0.11428305080288477
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.1957308626427993,
+          "upper": 0.8057308626427994,
+          "spread": 0.305,
+          "midpoint": 0.5007308626427993
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.18398848610236584,
+          "upper": 1,
+          "spread": 0.55,
+          "midpoint": 0.7339884861023659
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.69,
+          "midpoint": 0.3109483223891338
+        }
+      ],
+      "quiz_flow_id": "medium",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "medium-vulnerabilities-phishing",
+            "medium-vulnerabilities-social-engineering",
+            "medium-vulnerabilities-malware",
+            "medium-vulnerabilities-ransomware",
+            "medium-vulnerabilities-mitm",
+            "medium-vulnerabilities-insider-threat",
+            "medium-vulnerabilities-zero-day",
+            "medium-vulnerabilities-injection",
+            "medium-vulnerabilities-prompt-injection",
+            "medium-vulnerabilities-sleeper-agent",
+            "medium-vulnerabilities-data-poisoning",
+            "medium-vulnerabilities-model-stealing"
+          ],
+          "question_id": "medium-vulnerabilities"
+        },
+        {
+          "type": "single",
+          "value": "medium-system-prompts-basic",
+          "question_id": "medium-system-prompts"
+        },
+        {
+          "type": "single",
+          "value": "medium-off-the-rails-never",
+          "question_id": "medium-off-the-rails"
+        },
+        {
+          "type": "single",
+          "value": "medium-competition-neutral",
+          "question_id": "medium-competition"
+        },
+        {
+          "type": "single",
+          "value": "medium-governance-no",
+          "question_id": "medium-governance"
+        },
+        {
+          "type": "single",
+          "value": "medium-speed-risk",
+          "question_id": "medium-speed"
+        }
+      ],
+      "visitor_key": "p256:wPhairQ2ZUeNDp3yAtEtAZqunmhcPun-8cZ1572CAK4qOJhQ33qbjW1M3cfdDYR6iZIc8pcHhxAkVNVPPk9yKA",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:wPhairQ2ZUeNDp3yAtEtAZqunmhcPun-8cZ1572CAK4qOJhQ33qbjW1M3cfdDYR6iZIc8pcHhxAkVNVPPk9yKA|n=1|t=2026-11-19T15:07:09.066Z|m=0.11428305080288477|lo=0|hi=0.8057308626427994|p10=0.01924386084186393|p90=0.2665063477273338|f=0.5007308626427993:0.305,0.7339884861023659:0.55,0.3109483223891338:0.69|q=medium|g=",
+      "signature": "HgIEizYmufYfVOou4oyShsTNhIwoy2mQPNozvCTGNULtM3SXg6K5yK4KtTh_3puvF6LKCEf5Izy98O1nE6tGuQ",
+      "page_version": "d71f0376ed01f83fd5504b82924ba8215318fc44",
+      "calibration": {
+        "flow": "medium",
+        "spread": 58.4,
+        "midpoint": 77,
+        "applied_at": "2026-11-19T15:05:55.275Z",
+        "per_factor": 91.7
+      }
+    },
+    {
+      "submitted_at": "2026-11-19T17:19:23.414+00:00",
+      "summary": {
+        "p10": 0.030679230293481685,
+        "p90": 0.20882190283501642,
+        "lower": 0,
+        "upper": 0.34121228116477526,
+        "midpoint": 0.14385055855905587
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.2073052109908801,
+          "upper": 1,
+          "spread": 0.685,
+          "midpoint": 0.8923052109908801
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.95,
+          "upper": 1,
+          "spread": 0.05,
+          "midpoint": 1
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0,
+          "upper": 0.34121228116477526,
+          "spread": 0.18,
+          "midpoint": 0.16121228116477526
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-rag",
+            "expert-continuous-learning-tool-based",
+            "expert-continuous-learning-finetuning"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-prompting",
+            "expert-self-improvement-coding",
+            "expert-self-improvement-synthetic-data",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-biology",
+            "expert-self-replication-cellular-automata",
+            "expert-self-replication-software",
+            "expert-self-replication-3d-printing",
+            "expert-self-replication-von-neumann-probe"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-campaign-organisations-pauseai"
+          ],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-research-organisations-aisi",
+            "expert-research-organisations-redwood-research",
+            "expert-research-organisations-metr"
+          ],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-spending-about-right",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 27,
+      "gate_recommended_level": "expert",
+      "expert_verified": true,
+      "gate_answers": [
+        "paperclip-maximizer",
+        "attention-is-all-you-need",
+        "adhd",
+        "john-von-neumann",
+        "alan-turing",
+        "embedding",
+        "isaac-asimov",
+        "agent",
+        "red-team",
+        "wireframe-model",
+        "latent-space",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "hallucination"
+      ],
+      "visitor_key": "p256:OfH0qoIN5_cLoW1A8aMm_RrDWlzVrldhB0mbCzixhnhgElAxcf5P4kirfQdTtD769CEQTGKKdMHKfb4swTSxwg",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:OfH0qoIN5_cLoW1A8aMm_RrDWlzVrldhB0mbCzixhnhgElAxcf5P4kirfQdTtD769CEQTGKKdMHKfb4swTSxwg|n=1|t=2026-11-19T17:19:23.414Z|m=0.14385055855905587|lo=0|hi=0.34121228116477526|p10=0.030679230293481685|p90=0.20882190283501642|f=0.8923052109908801:0.685,1:0.05,0.16121228116477526:0.18|q=expert|g=27",
+      "signature": "rS6S5zt3WZPCvinEWATsCR9eUR-iJgB7ornB4qmBzhQ2h8J3cWk1oQxuhR2ynmbloopBlgLv77kpgNr-_HZSIA",
+      "page_version": "9ab1d91ef29508351b024cf2310368cf2b4e0bcc",
+      "calibration": {
+        "flow": "expert",
+        "spread": 42.9,
+        "midpoint": 52.4,
+        "applied_at": "2026-11-19T17:18:46.201Z",
+        "per_factor": 80.6
+      }
+    },
+    {
+      "submitted_at": "2026-11-19T19:37:08.519+00:00",
+      "summary": {
+        "p10": 0.03376023756020842,
+        "p90": 0.03842318446784583,
+        "lower": 0.03247855981805228,
+        "upper": 0.039695208929886594,
+        "midpoint": 0.03608688437396944
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.7200806759977708,
+          "upper": 0.8800806759977707,
+          "spread": 0.08,
+          "midpoint": 0.8000806759977708
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.0500974659476737,
+          "upper": 0.0500974659476737,
+          "spread": 0,
+          "midpoint": 0.0500974659476737
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.9003261162166406,
+          "upper": 0.9003261162166406,
+          "spread": 0,
+          "midpoint": 0.9003261162166406
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-rag",
+            "expert-continuous-learning-tool-based",
+            "expert-continuous-learning-finetuning"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-prompting",
+            "expert-self-improvement-coding",
+            "expert-self-improvement-synthetic-data",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-biology",
+            "expert-self-replication-cellular-automata",
+            "expert-self-replication-software",
+            "expert-self-replication-3d-printing",
+            "expert-self-replication-von-neumann-probe"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-campaign-organisations-pauseai"
+          ],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-research-organisations-metr"
+          ],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-spending-about-right",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 26,
+      "gate_recommended_level": "expert",
+      "expert_verified": true,
+      "gate_answers": [
+        "paperclip-maximizer",
+        "attention-is-all-you-need",
+        "embedding",
+        "agent",
+        "latent-space",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "unsupervised-learning",
+        "hallucination"
+      ],
+      "visitor_key": "p256:1z7pIi0HwaYdimoAys_vqvlPaBAFxnFIHoBiQGTTN8T2DyO2l-Ol3mllXajpXmAbEzGGnpqParNfUhy0s18SwA",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:1z7pIi0HwaYdimoAys_vqvlPaBAFxnFIHoBiQGTTN8T2DyO2l-Ol3mllXajpXmAbEzGGnpqParNfUhy0s18SwA|n=1|t=2026-11-19T19:37:08.519Z|m=0.03608688437396944|lo=0.03247855981805228|hi=0.039695208929886594|p10=0.03376023756020842|p90=0.03842318446784583|f=0.8000806759977708:0.08,0.0500974659476737:0,0.9003261162166406:0|q=expert|g=26",
+      "signature": "PGT6V15WKI6Z360jl--HBLJvuZMNKIcKktGAtmKNq-Jq3457-nXEozRaeJLHlz6Ag6-0_FbOqFE0frpZBX8eMA",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "expert",
+        "spread": 48.6,
+        "midpoint": 50.5,
+        "applied_at": "2026-11-19T19:35:00.664Z",
+        "per_factor": 79.6
+      }
+    },
+    {
+      "submitted_at": "2026-11-20T13:40:22.212+00:00",
+      "summary": {
+        "p10": 0.04647664976299933,
+        "p90": 0.45494021791738737,
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0.3171440997727795
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.765,
+          "midpoint": 0.7193172534402206
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.14200000000000002,
+          "upper": 1,
+          "spread": 0.522,
+          "midpoint": 0.664
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.14200000000000002,
+          "upper": 1,
+          "spread": 0.522,
+          "midpoint": 0.664
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-blade-runner",
+            "entertainment-starwars",
+            "entertainment-robocop",
+            "entertainment-wall-e",
+            "entertainment-portal",
+            "entertainment-ironman"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-supernova",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-weaponofmassdestruction",
+            "catastrophe-unknownunknowns"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-easy",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:X7zN019okQWDa9kpf3kSmV4UxPXp-tiKmgaFXmu30PfZKwmn_GBfP3Ka0qtnjYFgrGZdQALxB3_Zf17WNlYRMw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:X7zN019okQWDa9kpf3kSmV4UxPXp-tiKmgaFXmu30PfZKwmn_GBfP3Ka0qtnjYFgrGZdQALxB3_Zf17WNlYRMw|n=1|t=2026-11-20T13:40:22.212Z|m=0.3171440997727795|lo=0|hi=1|p10=0.04647664976299933|p90=0.45494021791738737|f=0.7193172534402206:0.765,0.664:0.522,0.664:0.522|q=beginner|g=",
+      "signature": "NTdqJXhyYJxoj56D1Jq8NNSqPnl1v50hRXDp7aN4a9aq0Xmn_pM60msFzxYZn8WJbNM4TKGQGt0RtE7len2Bow",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 52.2,
+        "midpoint": 29.3,
+        "applied_at": "2026-11-20T13:39:52.005Z",
+        "per_factor": 66.4
+      }
+    },
+    {
+      "submitted_at": "2026-11-20T14:50:11.488+00:00",
+      "summary": {
+        "p10": 0.045791291712536535,
+        "p90": 0.5008163746683258,
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0.5516571557544053
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.2023491049743636,
+          "upper": 1,
+          "spread": 0.705,
+          "midpoint": 0.9073491049743636
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 1,
+          "midpoint": 1
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.615,
+          "midpoint": 0.6079877664837636
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-terminator",
+            "entertainment-blade-runner",
+            "entertainment-alien",
+            "entertainment-ex-machina",
+            "entertainment-irobot",
+            "entertainment-2001",
+            "entertainment-judgedredd",
+            "entertainment-robocop",
+            "entertainment-trumanshow",
+            "entertainment-hitchhikersguide",
+            "entertainment-dont-look-up"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-supervulcano",
+            "catastrophe-supernova",
+            "catastrophe-gamma-ray-burst",
+            "catastrophe-impactevent",
+            "catastrophe-geomagneticstorm",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-weaponofmassdestruction",
+            "catastrophe-xriskai",
+            "catastrophe-sriskai",
+            "catastrophe-unknownunknowns"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-medium",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:NK5qMuMYsxkD5Dw48_BTEIKm_0o0FH3ADLXpjCN8xst2kpPsNNBkTj6pW41c-0K3smk-alGf0rPPqDmHQfdVsQ",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:NK5qMuMYsxkD5Dw48_BTEIKm_0o0FH3ADLXpjCN8xst2kpPsNNBkTj6pW41c-0K3smk-alGf0rPPqDmHQfdVsQ|n=1|t=2026-11-20T14:50:11.488Z|m=0.5516571557544053|lo=0|hi=1|p10=0.045791291712536535|p90=0.5008163746683258|f=0.9073491049743636:0.705,1:1,0.6079877664837636:0.615|q=beginner|g=",
+      "signature": "dupFQp4-5an4iDRUiFfQzdZs-9z6uWTWzvBd6ERNL8NvTxq2QhDlUHVUqwzv6IKF3h6LptWBHkqTOLhkr-foJw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 33.8,
+        "midpoint": 55.4,
+        "applied_at": "2026-11-20T14:48:45.738Z",
+        "per_factor": 82.1
+      }
+    },
+    {
+      "submitted_at": "2026-11-20T15:13:52.779+00:00",
+      "summary": {
+        "p10": 0.05474502713341763,
+        "p90": 0.4232119582411162,
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0.28744676074456754
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.905,
+          "midpoint": 0.684647243267934
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.28560441673306486,
+          "upper": 1,
+          "spread": 0.38,
+          "midpoint": 0.6656044167330648
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.2507748369170818,
+          "upper": 1,
+          "spread": 0.38,
+          "midpoint": 0.6307748369170818
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-terminator",
+            "entertainment-blade-runner",
+            "entertainment-alien",
+            "entertainment-ex-machina",
+            "entertainment-irobot",
+            "entertainment-her",
+            "entertainment-starwars",
+            "entertainment-2001",
+            "entertainment-robocop",
+            "entertainment-ghostintheshell",
+            "entertainment-westworld",
+            "entertainment-trumanshow",
+            "entertainment-transcendence",
+            "entertainment-wall-e",
+            "entertainment-ironman",
+            "entertainment-dont-look-up"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-geomagneticstorm",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-xriskai",
+            "catastrophe-unknownunknowns"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-protein-folding",
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-easy",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:8GnQ4vW2yfMV4BWvXf5DHQb8N75DKuZV2SX_lr4Od7A0RMOU5ZlegWZ8dUDihHze5E71VjcxtJMj6dsnz3P0MA",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:8GnQ4vW2yfMV4BWvXf5DHQb8N75DKuZV2SX_lr4Od7A0RMOU5ZlegWZ8dUDihHze5E71VjcxtJMj6dsnz3P0MA|n=1|t=2026-11-20T15:13:52.779Z|m=0.28744676074456754|lo=0|hi=1|p10=0.05474502713341763|p90=0.4232119582411162|f=0.684647243267934:0.905,0.6656044167330648:0.38,0.6307748369170818:0.38|q=beginner|g=",
+      "signature": "RHUJ-WP4afZ0gLFJ1G_ycOFR-rmdpGn790NQXuMeVY-3gC8OT0jVCaGYioS0T7miGF608WfbxEcYpVSH1HbATw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 38,
+        "midpoint": 34,
+        "applied_at": "2026-11-20T15:12:43.883Z",
+        "per_factor": 69.8
+      }
+    },
+    {
+      "submitted_at": "2026-11-20T23:36:54.914+00:00",
+      "summary": {
+        "p10": 0.19873168338778716,
+        "p90": 0.647385798289976,
+        "lower": 0.06052289006206712,
+        "upper": 1,
+        "midpoint": 0.6443808682198435
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.46185166861563376,
+          "upper": 1,
+          "spread": 0.535,
+          "midpoint": 0.9968516686156338
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.36200000000000004,
+          "upper": 1,
+          "spread": 0.442,
+          "midpoint": 0.804
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.36200000000000004,
+          "upper": 1,
+          "spread": 0.442,
+          "midpoint": 0.804
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-terminator",
+            "entertainment-irobot",
+            "entertainment-her"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-supervulcano",
+            "catastrophe-supernova",
+            "catastrophe-impactevent",
+            "catastrophe-geomagneticstorm",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-weaponofmassdestruction",
+            "catastrophe-xriskai"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-protein-folding",
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-medium",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:aGxgioAleXKGu56njbw2Ql3JQ1DO18X_BAPATSaK4gceGdq6o0KI6tk485sDLRL_d8CkC8sNsaUyuXKTWiDjZw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:aGxgioAleXKGu56njbw2Ql3JQ1DO18X_BAPATSaK4gceGdq6o0KI6tk485sDLRL_d8CkC8sNsaUyuXKTWiDjZw|n=1|t=2026-11-20T23:36:54.914Z|m=0.6443808682198435|lo=0.06052289006206712|hi=1|p10=0.19873168338778716|p90=0.647385798289976|f=0.9968516686156338:0.535,0.804:0.442,0.804:0.442|q=beginner|g=",
+      "signature": "4rzH-R31Ea5pBAQgSEWodeUmLsafX8lrEvJ8cJxlzEgh-WRgEq5hTHVlTBuxL0MFTKEqrmxJrunaBlMPXGJIaw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 44.2,
+        "midpoint": 51.9,
+        "applied_at": "2026-11-20T23:35:29.184Z",
+        "per_factor": 80.4
+      }
+    },
+    {
+      "submitted_at": "2026-11-21T10:25:06.757+00:00",
+      "summary": {
+        "p10": 0.23222143262923084,
+        "p90": 0.7008575684866689,
+        "lower": 0.0809885459939732,
+        "upper": 1,
+        "midpoint": 0.8250147233965999
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.4613128541872807,
+          "upper": 1,
+          "spread": 0.505,
+          "midpoint": 0.9663128541872807
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.41900000000000004,
+          "upper": 1,
+          "spread": 0.505,
+          "midpoint": 0.924
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.41900000000000004,
+          "upper": 1,
+          "spread": 0.505,
+          "midpoint": 0.924
+        }
+      ],
+      "quiz_flow_id": "medium",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "medium-vulnerabilities-phishing",
+            "medium-vulnerabilities-social-engineering",
+            "medium-vulnerabilities-malware",
+            "medium-vulnerabilities-ransomware",
+            "medium-vulnerabilities-supply-chain",
+            "medium-vulnerabilities-mitm",
+            "medium-vulnerabilities-insider-threat",
+            "medium-vulnerabilities-zero-day",
+            "medium-vulnerabilities-injection",
+            "medium-vulnerabilities-prompt-injection",
+            "medium-vulnerabilities-sleeper-agent",
+            "medium-vulnerabilities-data-poisoning",
+            "medium-vulnerabilities-adversarial"
+          ],
+          "question_id": "medium-vulnerabilities"
+        },
+        {
+          "type": "single",
+          "value": "medium-system-prompts-medium",
+          "question_id": "medium-system-prompts"
+        },
+        {
+          "type": "single",
+          "value": "medium-off-the-rails-never",
+          "question_id": "medium-off-the-rails"
+        },
+        {
+          "type": "single",
+          "value": "medium-competition-neutral",
+          "question_id": "medium-competition"
+        },
+        {
+          "type": "single",
+          "value": "medium-governance-no",
+          "question_id": "medium-governance"
+        },
+        {
+          "type": "single",
+          "value": "medium-speed-risk",
+          "question_id": "medium-speed"
+        }
+      ],
+      "visitor_key": "p256:aGxgioAleXKGu56njbw2Ql3JQ1DO18X_BAPATSaK4gceGdq6o0KI6tk485sDLRL_d8CkC8sNsaUyuXKTWiDjZw",
+      "submit_count": 2,
+      "signed_payload": "pdoom/1|k=p256:aGxgioAleXKGu56njbw2Ql3JQ1DO18X_BAPATSaK4gceGdq6o0KI6tk485sDLRL_d8CkC8sNsaUyuXKTWiDjZw|n=2|t=2026-11-21T10:25:06.757Z|m=0.8250147233965999|lo=0.0809885459939732|hi=1|p10=0.23222143262923084|p90=0.7008575684866689|f=0.9663128541872807:0.505,0.924:0.505,0.924:0.505|q=medium|g=",
+      "signature": "czO7zU11nQzGgmR6WpKlxUE0QPVUJRDpp5y4_AJZp22BP9rB8nMXVJAfG598nyoL5uT63P-b8DdCvOmwg7NSUg",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "medium",
+        "spread": 50.5,
+        "midpoint": 78.9,
+        "applied_at": "2026-11-21T10:24:08.587Z",
+        "per_factor": 92.4
+      }
+    },
+    {
+      "submitted_at": "2026-11-21T20:14:39.13+00:00",
+      "summary": {
+        "p10": 0.17364799178013057,
+        "p90": 0.6354490359323421,
+        "lower": 0.02701119377346071,
+        "upper": 1,
+        "midpoint": 0.5005088051327412
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.6168662858684897,
+          "upper": 1,
+          "spread": 0.205,
+          "midpoint": 0.8218662858684896
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.6026027705316183,
+          "upper": 1,
+          "spread": 0.345,
+          "midpoint": 0.9476027705316183
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.07266438787442653,
+          "upper": 1,
+          "spread": 0.57,
+          "midpoint": 0.6426643878744265
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-terminator",
+            "entertainment-starwars",
+            "entertainment-trumanshow",
+            "entertainment-wall-e",
+            "entertainment-ironman",
+            "entertainment-dont-look-up"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-supernova",
+            "catastrophe-impactevent",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-weaponofmassdestruction",
+            "catastrophe-xriskai",
+            "catastrophe-sriskai"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-impossible",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:kZW9Mr3ZguyOghKCCPqrYBXTBY2GtfGyWrU6Ogt5BUYfJ8PeUqCdLg7iiNZCQvOvUhYopTQ9YbCApBzqYIRUXw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:kZW9Mr3ZguyOghKCCPqrYBXTBY2GtfGyWrU6Ogt5BUYfJ8PeUqCdLg7iiNZCQvOvUhYopTQ9YbCApBzqYIRUXw|n=1|t=2026-11-21T20:14:39.130Z|m=0.5005088051327412|lo=0.02701119377346071|hi=1|p10=0.17364799178013057|p90=0.6354490359323421|f=0.8218662858684896:0.205,0.9476027705316183:0.345,0.6426643878744265:0.57|q=beginner|g=",
+      "signature": "F3YOTYzqHcdgH8Zj5jQiTfe3nm79rJfpGyB4F9ZELUCmqi6jbuGFmTu2brHmiDsd9LHo3SqRestihB_f1N_pzg",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 44.5,
+        "midpoint": 71.8,
+        "applied_at": "2026-11-21T20:13:21.481Z",
+        "per_factor": 89.5
+      }
+    },
+    {
+      "submitted_at": "2026-11-22T03:13:33.094+00:00",
+      "summary": {
+        "p10": 0.10890731727952047,
+        "p90": 0.6480390070650234,
+        "lower": 0.004553855999999991,
+        "upper": 1,
+        "midpoint": 0.8200258559999999
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.23599999999999993,
+          "upper": 1,
+          "spread": 0.7,
+          "midpoint": 0.9359999999999999
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.03599999999999994,
+          "upper": 1,
+          "spread": 0.9,
+          "midpoint": 0.9359999999999999
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.5359999999999999,
+          "upper": 1,
+          "spread": 0.4,
+          "midpoint": 0.9359999999999999
+        }
+      ],
+      "quiz_flow_id": "medium",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "medium-vulnerabilities-phishing",
+            "medium-vulnerabilities-social-engineering",
+            "medium-vulnerabilities-malware",
+            "medium-vulnerabilities-ransomware",
+            "medium-vulnerabilities-supply-chain",
+            "medium-vulnerabilities-mitm",
+            "medium-vulnerabilities-insider-threat",
+            "medium-vulnerabilities-zero-day",
+            "medium-vulnerabilities-injection",
+            "medium-vulnerabilities-prompt-injection",
+            "medium-vulnerabilities-data-poisoning",
+            "medium-vulnerabilities-adversarial",
+            "medium-vulnerabilities-obfuscation"
+          ],
+          "question_id": "medium-vulnerabilities"
+        },
+        {
+          "type": "single",
+          "value": "medium-system-prompts-expert",
+          "question_id": "medium-system-prompts"
+        },
+        {
+          "type": "single",
+          "value": "medium-off-the-rails-low",
+          "question_id": "medium-off-the-rails"
+        },
+        {
+          "type": "single",
+          "value": "medium-competition-negative",
+          "question_id": "medium-competition"
+        },
+        {
+          "type": "single",
+          "value": "medium-governance-neutral",
+          "question_id": "medium-governance"
+        },
+        {
+          "type": "single",
+          "value": "medium-speed-risk",
+          "question_id": "medium-speed"
+        }
+      ],
+      "visitor_key": "p256:umeBjxcEpLUJyXNZ8fPcgg_8oq4J8Btj_4y5kalXDh0VWlS_5_hZfDJjpb3NDtPvH7TOwU3TOf-7CrwVMZ_cZA",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:umeBjxcEpLUJyXNZ8fPcgg_8oq4J8Btj_4y5kalXDh0VWlS_5_hZfDJjpb3NDtPvH7TOwU3TOf-7CrwVMZ_cZA|n=1|t=2026-11-22T03:13:33.094Z|m=0.8200258559999999|lo=0.004553855999999991|hi=1|p10=0.10890731727952047|p90=0.6480390070650234|f=0.9359999999999999:0.7,0.9359999999999999:0.9,0.9359999999999999:0.4|q=medium|g=",
+      "signature": "XGVSpVADINh2wKIxemel8IqV2-l-dEF9JvD2hbzDc51McVt79TZtHtMt0y5RknH9iiL5OoW6-TG-EcIXi2bqhQ",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "medium",
+        "spread": 37.1,
+        "midpoint": 82,
+        "applied_at": "2026-11-22T03:11:48.695Z",
+        "per_factor": 93.6
+      }
+    },
+    {
+      "submitted_at": "2026-11-22T18:04:39.681+00:00",
+      "summary": {
+        "p10": 0.02212654384233386,
+        "p90": 0.21981061756799058,
+        "lower": 0,
+        "upper": 0.4958277438033054,
+        "midpoint": 0.1684772168094334
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.805,
+          "midpoint": 0.7497059745750476
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.04702015783715652,
+          "upper": 1,
+          "spread": 0.7,
+          "midpoint": 0.7470201578371565
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.10582774380330541,
+          "upper": 0.4958277438033054,
+          "spread": 0.195,
+          "midpoint": 0.3008277438033054
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-terminator",
+            "entertainment-blade-runner",
+            "entertainment-alien",
+            "entertainment-irobot",
+            "entertainment-her",
+            "entertainment-startrek",
+            "entertainment-starwars",
+            "entertainment-2001",
+            "entertainment-judgedredd",
+            "entertainment-robocop",
+            "entertainment-ghostintheshell",
+            "entertainment-trumanshow",
+            "entertainment-wargames",
+            "entertainment-wall-e",
+            "entertainment-neuromancer",
+            "entertainment-portal",
+            "entertainment-hitchhikersguide",
+            "entertainment-ironman",
+            "entertainment-dont-look-up",
+            "entertainment-idiocracy"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-supervulcano",
+            "catastrophe-supernova",
+            "catastrophe-gamma-ray-burst",
+            "catastrophe-impactevent",
+            "catastrophe-geomagneticstorm",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-weaponofmassdestruction",
+            "catastrophe-xriskai",
+            "catastrophe-sriskai",
+            "catastrophe-unknownunknowns"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-protein-folding",
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-medium",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:wfKCPDXvnm6jmRcoQvoNPiZqY9C72P8x1f1RN5gU2tMW8wSbIOQ7t0rJPLpaNsymcJA2AxB7TlgmIniXSdfvzA",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:wfKCPDXvnm6jmRcoQvoNPiZqY9C72P8x1f1RN5gU2tMW8wSbIOQ7t0rJPLpaNsymcJA2AxB7TlgmIniXSdfvzA|n=1|t=2026-11-22T18:04:39.681Z|m=0.1684772168094334|lo=0|hi=0.4958277438033054|p10=0.02212654384233386|p90=0.21981061756799058|f=0.7497059745750476:0.805,0.7470201578371565:0.7,0.3008277438033054:0.195|q=beginner|g=",
+      "signature": "GaEPz3o2luGUwOF3SdtGBDJuH5S1QH46EPtZIAcabwPnld_b5ZiIiLMfpo4O58nzGAZ2XokmZwtHGf_Sbs6Pmw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 25.3,
+        "midpoint": 58.2,
+        "applied_at": "2026-11-22T17:58:11.071Z",
+        "per_factor": 83.5
+      }
+    },
+    {
+      "submitted_at": "2026-11-22T18:24:46.505+00:00",
+      "summary": {
+        "p10": 0.03056918565812915,
+        "p90": 0.2616684154892674,
+        "lower": 0,
+        "upper": 0.44953942965157867,
+        "midpoint": 0.11211511381222486
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.97,
+          "upper": 1,
+          "spread": 0.03,
+          "midpoint": 1
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.43473613363009944,
+          "upper": 1,
+          "spread": 0.315,
+          "midpoint": 0.7497361336300995
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0,
+          "upper": 0.44953942965157867,
+          "spread": 0.3,
+          "midpoint": 0.14953942965157868
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-rag",
+            "expert-continuous-learning-tool-based",
+            "expert-continuous-learning-finetuning"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-prompting",
+            "expert-self-improvement-coding",
+            "expert-self-improvement-synthetic-data",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-software"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-campaign-organisations-pauseai"
+          ],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-research-organisations-redwood-research",
+            "expert-research-organisations-metr"
+          ],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-commentators-doom-debates"
+          ],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-content-creators-robert-miles",
+            "expert-content-creators-siliconversations",
+            "expert-content-creators-rational-animations"
+          ],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-not-spending-enough",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 28,
+      "gate_recommended_level": "expert",
+      "expert_verified": true,
+      "gate_answers": [
+        "paperclip-maximizer",
+        "attention-is-all-you-need",
+        "john-von-neumann",
+        "alan-turing",
+        "embedding",
+        "agent",
+        "latent-space",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "unsupervised-learning",
+        "hallucination"
+      ],
+      "visitor_key": "p256:750wiwiIjdhXf_87MxULKrbY7V8zZlaxjJMV7AcwU4b8tp_01zWXnfVcCNBDrFYpokcPW9xffW9Rn__xHQicUw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:750wiwiIjdhXf_87MxULKrbY7V8zZlaxjJMV7AcwU4b8tp_01zWXnfVcCNBDrFYpokcPW9xffW9Rn__xHQicUw|n=1|t=2026-11-22T18:24:46.505Z|m=0.11211511381222486|lo=0|hi=0.44953942965157867|p10=0.03056918565812915|p90=0.2616684154892674|f=1:0.03,0.7497361336300995:0.315,0.14953942965157868:0.3|q=expert|g=28",
+      "signature": "bD3oO6W-TR5Ufj15Tql-GqSzinRNih3vHRQq-xM-0jvuU-wk1MSwVdW_BddJxB1tKx7D5FlPBTy-EgVp54wLMw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "expert",
+        "spread": 43.1,
+        "midpoint": 72.3,
+        "applied_at": "2026-11-22T18:22:20.617Z",
+        "per_factor": 89.8
+      }
+    },
+    {
+      "submitted_at": "2026-11-24T13:54:16.359+00:00",
+      "summary": {
+        "p10": 0.014855944221080051,
+        "p90": 0.44502120851205834,
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0.061729900997442126
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.9330343168120896,
+          "upper": 1,
+          "spread": 0.06,
+          "midpoint": 0.9930343168120896
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 1,
+          "midpoint": 0.13803184312314473
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 1,
+          "midpoint": 0.4503519384726095
+        }
+      ],
+      "quiz_flow_id": "medium",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "medium-vulnerabilities-phishing",
+            "medium-vulnerabilities-social-engineering",
+            "medium-vulnerabilities-malware",
+            "medium-vulnerabilities-ransomware",
+            "medium-vulnerabilities-supply-chain",
+            "medium-vulnerabilities-mitm",
+            "medium-vulnerabilities-insider-threat",
+            "medium-vulnerabilities-zero-day",
+            "medium-vulnerabilities-injection",
+            "medium-vulnerabilities-prompt-injection",
+            "medium-vulnerabilities-data-poisoning",
+            "medium-vulnerabilities-adversarial",
+            "medium-vulnerabilities-model-stealing",
+            "medium-vulnerabilities-obfuscation",
+            "medium-vulnerabilities-side-channel"
+          ],
+          "question_id": "medium-vulnerabilities"
+        },
+        {
+          "type": "single",
+          "value": "medium-system-prompts-medium",
+          "question_id": "medium-system-prompts"
+        },
+        {
+          "type": "single",
+          "value": "medium-off-the-rails-low",
+          "question_id": "medium-off-the-rails"
+        },
+        {
+          "type": "single",
+          "value": "medium-competition-neutral",
+          "question_id": "medium-competition"
+        },
+        {
+          "type": "single",
+          "value": "medium-governance-neutral",
+          "question_id": "medium-governance"
+        },
+        {
+          "type": "single",
+          "value": "medium-speed-no-risk",
+          "question_id": "medium-speed"
+        }
+      ],
+      "visitor_key": "p256:v3raC0C32VpipnU-R4PvkZi7ED7YQcJuhJJ51RjW3R8OyBLRBIbdYcWOmgs0h0rBMUVFZ3iDWGVpHjKtrVRGjA",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:v3raC0C32VpipnU-R4PvkZi7ED7YQcJuhJJ51RjW3R8OyBLRBIbdYcWOmgs0h0rBMUVFZ3iDWGVpHjKtrVRGjA|n=1|t=2026-11-24T13:54:16.359Z|m=0.061729900997442126|lo=0|hi=1|p10=0.014855944221080051|p90=0.44502120851205834|f=0.9930343168120896:0.06,0.13803184312314473:1,0.4503519384726095:1|q=medium|g=",
+      "signature": "nsg9sEbGrXEv9Faoc390EHDLTwrSSinPTbM2t2J6IiMJKfj1iBD_r7pO-8zzMUCVAaKUOloXfTHm-itCQR5H_w",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "medium",
+        "spread": 41.4,
+        "midpoint": 37,
+        "applied_at": "2026-11-24T13:51:56.481Z",
+        "per_factor": 71.8
+      }
+    },
+    {
+      "submitted_at": "2026-11-25T08:10:35.74+00:00",
+      "summary": {
+        "p10": 0,
+        "p90": 0,
+        "lower": 0,
+        "upper": 0,
+        "midpoint": 0
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 1,
+          "midpoint": 1
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0,
+          "upper": 0.5,
+          "spread": 0.5,
+          "midpoint": 0
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0,
+          "upper": 0,
+          "spread": 0,
+          "midpoint": 0
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-irobot",
+            "entertainment-startrek",
+            "entertainment-starwars",
+            "entertainment-trumanshow",
+            "entertainment-wall-e"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-supervulcano",
+            "catastrophe-supernova",
+            "catastrophe-gamma-ray-burst",
+            "catastrophe-impactevent",
+            "catastrophe-geomagneticstorm",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-weaponofmassdestruction",
+            "catastrophe-xriskai",
+            "catastrophe-sriskai",
+            "catastrophe-unknownunknowns"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-protein-folding",
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-easy",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:qJoXkdbLYDPewTsdxpfqidXWuAyBhZLEIjukLiSlDzeK0AkCQmom3IDMX7Mu7WVeEk_xNLqM-m8dgE-cGEhg9g",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:qJoXkdbLYDPewTsdxpfqidXWuAyBhZLEIjukLiSlDzeK0AkCQmom3IDMX7Mu7WVeEk_xNLqM-m8dgE-cGEhg9g|n=1|t=2026-11-25T08:10:35.740Z|m=0|lo=0|hi=0|p10=0|p90=0|f=1:1,0:0.5,0:0|q=beginner|g=",
+      "signature": "Tnth9eLh8ncPNzrakRQwRojWukfAbLAKSXBfVQCF9OucJku68wnKfHdPqjIx8M2wSF15v8Qu2ZdLf1m8xlGTsA",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 35.3,
+        "midpoint": 34.9,
+        "applied_at": "2026-11-25T08:09:19.976Z",
+        "per_factor": 70.4
+      }
+    },
+    {
+      "submitted_at": "2026-11-26T11:06:18.382+00:00",
+      "summary": {
+        "p10": 0.13802048482959678,
+        "p90": 0.6496654415487205,
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0.6837978409999997
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.571,
+          "upper": 1,
+          "spread": 0.31,
+          "midpoint": 0.8809999999999999
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 1,
+          "midpoint": 0.8809999999999999
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.44099999999999995,
+          "upper": 1,
+          "spread": 0.44,
+          "midpoint": 0.8809999999999999
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-terminator",
+            "entertainment-blade-runner",
+            "entertainment-ex-machina",
+            "entertainment-pantheon",
+            "entertainment-wall-e",
+            "entertainment-idiocracy"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-protein-folding",
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-impossible",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:yZsKf4k2X53aeEK--v1bRluTIUle6sA3mZYAb_MmKYXKBP28VHfJrl2YE7Ab-y4T3FP3BUyB3RDHabFpgyusOw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:yZsKf4k2X53aeEK--v1bRluTIUle6sA3mZYAb_MmKYXKBP28VHfJrl2YE7Ab-y4T3FP3BUyB3RDHabFpgyusOw|n=1|t=2026-11-26T11:06:18.382Z|m=0.6837978409999997|lo=0|hi=1|p10=0.13802048482959678|p90=0.6496654415487205|f=0.8809999999999999:0.31,0.8809999999999999:1,0.8809999999999999:0.44|q=beginner|g=",
+      "signature": "wdbne6yCK_17S_zzzAkjtC629cCxlSAFTEBmWpsz5gQhx2b2O-2GeksQX2TH_uuhy0F6EfsJxCBrTbRyfacV_Q",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 54.7,
+        "midpoint": 68.4,
+        "applied_at": "2026-11-26T11:05:56.276Z",
+        "per_factor": 88.1
+      }
+    },
+    {
+      "submitted_at": "2026-11-27T08:10:10.334+00:00",
+      "summary": {
+        "p10": 0.15859481972976514,
+        "p90": 0.6249186579572684,
+        "lower": 0.038438565460220134,
+        "upper": 1,
+        "midpoint": 0.6471632805600525
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.48,
+          "upper": 1,
+          "spread": 0.52,
+          "midpoint": 1
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.217998637204322,
+          "upper": 1,
+          "spread": 0.5,
+          "midpoint": 0.717998637204322
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.3673433271683053,
+          "upper": 1,
+          "spread": 0.534,
+          "midpoint": 0.9013433271683052
+        }
+      ],
+      "quiz_flow_id": "medium",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "medium-vulnerabilities-phishing",
+            "medium-vulnerabilities-social-engineering",
+            "medium-vulnerabilities-malware",
+            "medium-vulnerabilities-ransomware",
+            "medium-vulnerabilities-supply-chain",
+            "medium-vulnerabilities-mitm",
+            "medium-vulnerabilities-insider-threat",
+            "medium-vulnerabilities-zero-day",
+            "medium-vulnerabilities-injection",
+            "medium-vulnerabilities-prompt-injection",
+            "medium-vulnerabilities-sleeper-agent",
+            "medium-vulnerabilities-data-poisoning",
+            "medium-vulnerabilities-adversarial",
+            "medium-vulnerabilities-model-stealing",
+            "medium-vulnerabilities-obfuscation",
+            "medium-vulnerabilities-side-channel"
+          ],
+          "question_id": "medium-vulnerabilities"
+        },
+        {
+          "type": "single",
+          "value": "medium-system-prompts-basic",
+          "question_id": "medium-system-prompts"
+        },
+        {
+          "type": "single",
+          "value": "medium-off-the-rails-never",
+          "question_id": "medium-off-the-rails"
+        },
+        {
+          "type": "single",
+          "value": "medium-competition-negative",
+          "question_id": "medium-competition"
+        },
+        {
+          "type": "single",
+          "value": "medium-governance-no",
+          "question_id": "medium-governance"
+        },
+        {
+          "type": "single",
+          "value": "medium-speed-risk",
+          "question_id": "medium-speed"
+        }
+      ],
+      "visitor_key": "p256:OgzllTpb33UUtbi47PMPN3RqRtGmf6HUXjwHy7sG0DIY3QP6qTvST8dxWEdmPAQGcyO0wM6x45B8UMrTcilEdQ",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:OgzllTpb33UUtbi47PMPN3RqRtGmf6HUXjwHy7sG0DIY3QP6qTvST8dxWEdmPAQGcyO0wM6x45B8UMrTcilEdQ|n=1|t=2026-11-27T08:10:10.334Z|m=0.6471632805600525|lo=0.038438565460220134|hi=1|p10=0.15859481972976514|p90=0.6249186579572684|f=1:0.52,0.717998637204322:0.5,0.9013433271683052:0.534|q=medium|g=",
+      "signature": "s0j6njjSeYVJWqfsbdGh73-0l-rkyhNmhT_OyjzSbXr8TNj_3a58lGi5SCfh-7UkiegCLBZBxfLsfFpuFuHVMw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "medium",
+        "spread": 53.4,
+        "midpoint": 92.2,
+        "applied_at": "2026-11-27T08:09:14.706Z",
+        "per_factor": 97.3
+      }
+    },
+    {
+      "submitted_at": "2026-11-28T18:24:38.944+00:00",
+      "summary": {
+        "p10": 0.47103214449371267,
+        "p90": 0.7945308549586546,
+        "lower": 0.28388947400000003,
+        "upper": 1,
+        "midpoint": 0.7761515590000001
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.674,
+          "upper": 1,
+          "spread": 0.245,
+          "midpoint": 0.919
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.649,
+          "upper": 1,
+          "spread": 0.27,
+          "midpoint": 0.919
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.649,
+          "upper": 1,
+          "spread": 0.27,
+          "midpoint": 0.919
+        }
+      ],
+      "quiz_flow_id": "beginner",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "entertainment-blackmirror",
+            "entertainment-matrix",
+            "entertainment-terminator",
+            "entertainment-blade-runner",
+            "entertainment-alien",
+            "entertainment-ex-machina",
+            "entertainment-irobot",
+            "entertainment-her",
+            "entertainment-startrek",
+            "entertainment-starwars",
+            "entertainment-2001",
+            "entertainment-robocop",
+            "entertainment-ghostintheshell",
+            "entertainment-westworld",
+            "entertainment-trumanshow",
+            "entertainment-transcendence",
+            "entertainment-wall-e",
+            "entertainment-portal",
+            "entertainment-hitchhikersguide",
+            "entertainment-ironman",
+            "entertainment-dont-look-up",
+            "entertainment-idiocracy"
+          ],
+          "question_id": "beginner-entertainment"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "catastrophe-supervulcano",
+            "catastrophe-supernova",
+            "catastrophe-gamma-ray-burst",
+            "catastrophe-impactevent",
+            "catastrophe-geomagneticstorm",
+            "catastrophe-pandemic",
+            "catastrophe-climatechange",
+            "catastrophe-nuclearwar",
+            "catastrophe-weaponofmassdestruction",
+            "catastrophe-xriskai",
+            "catastrophe-sriskai"
+          ],
+          "question_id": "beginner-catastrophes"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "capability-protein-folding",
+            "capability-companion",
+            "capability-warfare",
+            "capability-programming",
+            "capability-mass-surveillance",
+            "capability-trading",
+            "capability-research",
+            "capability-propaganda"
+          ],
+          "question_id": "beginner-capability"
+        },
+        {
+          "type": "single",
+          "value": "control-impossible",
+          "question_id": "beginner-control"
+        }
+      ],
+      "visitor_key": "p256:VOpqFZj3-05c2QJiBQMtZq5ZOgKZpx5Ah8bb6NtnX4m2e1vEY5BKqxqnDM_xoB2-X0_Ky93KqrkNkQi3q5AaXw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:VOpqFZj3-05c2QJiBQMtZq5ZOgKZpx5Ah8bb6NtnX4m2e1vEY5BKqxqnDM_xoB2-X0_Ky93KqrkNkQi3q5AaXw|n=1|t=2026-11-28T18:24:38.944Z|m=0.7761515590000001|lo=0.28388947400000003|hi=1|p10=0.47103214449371267|p90=0.7945308549586546|f=0.919:0.245,0.919:0.27,0.919:0.27|q=beginner|g=",
+      "signature": "vQBW1ai20muKljWbC-TG7B_abAwB9YiQTlOBUqWIbWt-CF1A-rGa8vESwbJECD03AcLpPRpxSFS4cHuvMsBusA",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "beginner",
+        "spread": 27,
+        "midpoint": 77.7,
+        "applied_at": "2026-11-28T18:24:20.895Z",
+        "per_factor": 91.9
+      }
+    },
+    {
+      "submitted_at": "2026-11-30T01:25:53.95+00:00",
+      "summary": {
+        "p10": 0.0700878874920199,
+        "p90": 0.6152551056836792,
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0.25599926800375217
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.965,
+          "upper": 1,
+          "spread": 0.035,
+          "midpoint": 1
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.82,
+          "midpoint": 0.3164556467483284
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.48395781331196747,
+          "upper": 1,
+          "spread": 0.325,
+          "midpoint": 0.8089578133119675
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-rag",
+            "expert-continuous-learning-tool-based",
+            "expert-continuous-learning-finetuning"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-prompting",
+            "expert-self-improvement-coding",
+            "expert-self-improvement-synthetic-data",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-biology",
+            "expert-self-replication-cellular-automata",
+            "expert-self-replication-software",
+            "expert-self-replication-3d-printing",
+            "expert-self-replication-von-neumann-probe"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-not-spending-enough",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 25,
+      "gate_recommended_level": "medium",
+      "expert_verified": false,
+      "gate_answers": [
+        "attention-is-all-you-need",
+        "alan-turing",
+        "embedding",
+        "agent",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "unsupervised-learning",
+        "hallucination"
+      ],
+      "visitor_key": "p256:HgCv9627zT6EHH0FcV7l5DYBan7oeXQ5S3OLs4CN-jEnVY0c2zmLofwyews_SyNcuKcsvz3HjTCEMLmylV6Zkw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:HgCv9627zT6EHH0FcV7l5DYBan7oeXQ5S3OLs4CN-jEnVY0c2zmLofwyews_SyNcuKcsvz3HjTCEMLmylV6Zkw|n=1|t=2026-11-30T01:25:53.950Z|m=0.25599926800375217|lo=0|hi=1|p10=0.0700878874920199|p90=0.6152551056836792|f=1:0.035,0.3164556467483284:0.82,0.8089578133119675:0.325|q=expert|g=25",
+      "signature": "mKaqNCj47JuxNmFykUXYzr4GE0Sm_a2AHIVPBkzSnuR7pyReMg0xso9QcpxpOpLEOKdVFSro8DTUmYUSKeZzMg",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "expert",
+        "spread": 54.3,
+        "midpoint": 68.6,
+        "applied_at": "2026-11-30T00:38:57.860Z",
+        "per_factor": 88.2
+      }
+    },
+    {
+      "submitted_at": "2026-11-30T13:37:57.336+00:00",
+      "summary": {
+        "p10": 0.4129561411127068,
+        "p90": 0.8184290983025295,
+        "lower": 0.2511,
+        "upper": 1,
+        "midpoint": 1
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.62,
+          "upper": 1,
+          "spread": 0.38,
+          "midpoint": 1
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.5,
+          "upper": 1,
+          "spread": 0.5,
+          "midpoint": 1
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.81,
+          "upper": 1,
+          "spread": 0.19,
+          "midpoint": 1
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-finetuning"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-coding",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-biology",
+            "expert-self-replication-cellular-automata",
+            "expert-self-replication-software",
+            "expert-self-replication-3d-printing",
+            "expert-self-replication-von-neumann-probe"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-campaign-organisations-pauseai"
+          ],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-not-spending-enough",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 29,
+      "gate_recommended_level": "expert",
+      "expert_verified": true,
+      "gate_answers": [
+        "paperclip-maximizer",
+        "attention-is-all-you-need",
+        "john-von-neumann",
+        "alan-turing",
+        "embedding",
+        "isaac-asimov",
+        "schrodingers-cat",
+        "agent",
+        "red-team",
+        "latent-space",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "unsupervised-learning",
+        "hallucination"
+      ],
+      "visitor_key": "p256:g87sQUFc-bGuUSLZBfXOqClzjQAg62jOvtI5E-Vz4VwCoR4-ubPGaJjgmP3Z2uRzVv_woBsjdD_8f6bvaiOMNQ",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:g87sQUFc-bGuUSLZBfXOqClzjQAg62jOvtI5E-Vz4VwCoR4-ubPGaJjgmP3Z2uRzVv_woBsjdD_8f6bvaiOMNQ|n=1|t=2026-11-30T13:37:57.336Z|m=1|lo=0.2511|hi=1|p10=0.4129561411127068|p90=0.8184290983025295|f=1:0.38,1:0.5,1:0.19|q=expert|g=29",
+      "signature": "g4ppw_IPM-MS7cK1bEKBWybx8xWYde4QHLOBsgHI8C3gbq0agB8eDKtwgsSbzyo-ynRGqrszgAbBr4_INEY1Aw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "expert",
+        "spread": 61.4,
+        "midpoint": 66.2,
+        "applied_at": "2026-11-30T13:36:50.281Z",
+        "per_factor": 87.2
+      }
+    },
+    {
+      "submitted_at": "2026-12-01T14:24:34.953+00:00",
+      "summary": {
+        "p10": 0.21862853108287902,
+        "p90": 0.719728504654236,
+        "lower": 0.05247839968107965,
+        "upper": 1,
+        "midpoint": 0.58313404753555
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.89,
+          "upper": 1,
+          "spread": 0.11,
+          "midpoint": 1
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.10486276565329263,
+          "upper": 1,
+          "spread": 0.6,
+          "midpoint": 0.7048627656532926
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.5623015343562375,
+          "upper": 1,
+          "spread": 0.265,
+          "midpoint": 0.8273015343562374
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-finetuning"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-prompting",
+            "expert-self-improvement-coding",
+            "expert-self-improvement-synthetic-data",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-cellular-automata",
+            "expert-self-replication-software",
+            "expert-self-replication-3d-printing",
+            "expert-self-replication-von-neumann-probe"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-campaign-organisations-pauseai"
+          ],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-research-organisations-metr"
+          ],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-not-spending-enough",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 29,
+      "gate_recommended_level": "expert",
+      "expert_verified": true,
+      "gate_answers": [
+        "paperclip-maximizer",
+        "attention-is-all-you-need",
+        "alan-turing",
+        "embedding",
+        "isaac-asimov",
+        "agent",
+        "red-team",
+        "latent-space",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "unsupervised-learning",
+        "hallucination"
+      ],
+      "visitor_key": "p256:7RDZtr7UW3jU_Xpw9PoMdUnz8G2CTlB3BaUpLHHCkeyB37XIuArT0K2x-vfFg7ROzwoCCPT_MbyTzcc0EA0AGQ",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:7RDZtr7UW3jU_Xpw9PoMdUnz8G2CTlB3BaUpLHHCkeyB37XIuArT0K2x-vfFg7ROzwoCCPT_MbyTzcc0EA0AGQ|n=1|t=2026-12-01T14:24:34.953Z|m=0.58313404753555|lo=0.05247839968107965|hi=1|p10=0.21862853108287902|p90=0.719728504654236|f=1:0.11,0.7048627656532926:0.6,0.8273015343562374:0.265|q=expert|g=29",
+      "signature": "S0aOdfvHAvsHXjX3w0jjIt2vRRp5sXFuuRhOjLmfTpe57B50aAqUKzPKSaPFILpcegDpPkzyj30j_8JTwWXbcQ",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "expert",
+        "spread": 56,
+        "midpoint": 68,
+        "applied_at": "2026-12-01T14:22:06.490Z",
+        "per_factor": 87.9
+      }
+    },
+    {
+      "submitted_at": "2026-12-01T14:37:45.8+00:00",
+      "summary": {
+        "p10": 0.06959172153674617,
+        "p90": 0.30595206637345534,
+        "lower": 0.01155066091423556,
+        "upper": 0.5076828281011064,
+        "midpoint": 0.22676473463307498
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0.30663218494198075,
+          "upper": 1,
+          "spread": 0.51,
+          "midpoint": 0.8166321849419808
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0.04768282810110641,
+          "upper": 0.5076828281011064,
+          "spread": 0.23,
+          "midpoint": 0.2776828281011064
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.79,
+          "upper": 1,
+          "spread": 0.21,
+          "midpoint": 1
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-rag",
+            "expert-continuous-learning-tool-based"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-prompting",
+            "expert-self-improvement-coding",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-biology",
+            "expert-self-replication-cellular-automata",
+            "expert-self-replication-software",
+            "expert-self-replication-3d-printing",
+            "expert-self-replication-von-neumann-probe"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-campaign-organisations-pauseai",
+            "expert-campaign-organisations-controlai"
+          ],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-research-organisations-metr"
+          ],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-commentators-doom-debates"
+          ],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-content-creators-robert-miles",
+            "expert-content-creators-lethal-intelligence"
+          ],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-not-spending-enough",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 29,
+      "gate_recommended_level": "expert",
+      "expert_verified": true,
+      "gate_answers": [
+        "paperclip-maximizer",
+        "attention-is-all-you-need",
+        "john-von-neumann",
+        "alan-turing",
+        "embedding",
+        "isaac-asimov",
+        "agent",
+        "latent-space",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "unsupervised-learning",
+        "hallucination"
+      ],
+      "visitor_key": "p256:NVIPc4T_WX45OryGyIbVcPRm20C5nPAFLDvDvQuw27o3w1CZaKxP9KYlrmoiRcRRnPHM5xOOHnGVKC1_O6NzMw",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:NVIPc4T_WX45OryGyIbVcPRm20C5nPAFLDvDvQuw27o3w1CZaKxP9KYlrmoiRcRRnPHM5xOOHnGVKC1_O6NzMw|n=1|t=2026-12-01T14:37:45.800Z|m=0.22676473463307498|lo=0.01155066091423556|hi=0.5076828281011064|p10=0.06959172153674617|p90=0.30595206637345534|f=0.8166321849419808:0.51,0.2776828281011064:0.23,1:0.21|q=expert|g=29",
+      "signature": "Y65Ug55MnlTL4Dr2Yzu6rWHjq6wjdDU4XqIno7Om4lDNVtxQ2_ZZM3qIzj3EBgJnRkktV4mamNwPCN-5TBrbEw",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "expert",
+        "spread": 43,
+        "midpoint": 72.3,
+        "applied_at": "2026-12-01T14:36:00.909Z",
+        "per_factor": 89.8
+      }
+    },
+    {
+      "submitted_at": "2026-12-02T01:25:51.274+00:00",
+      "summary": {
+        "p10": 0.02390915744889955,
+        "p90": 0.38212521004963623,
+        "lower": 0,
+        "upper": 0.8023034585914839,
+        "midpoint": 0.1846478290704044
+      },
+      "factors": [
+        {
+          "key": "powerfulAi",
+          "label": "P(powerful AI)",
+          "lower": 0,
+          "upper": 1,
+          "spread": 0.76,
+          "midpoint": 0.6426926775460602
+        },
+        {
+          "key": "dangerousBehavior",
+          "label": "P(dangerous behavior | powerful AI)",
+          "lower": 0,
+          "upper": 0.8023034585914839,
+          "spread": 0.515,
+          "midpoint": 0.2873034585914839
+        },
+        {
+          "key": "globalCatastrophe",
+          "label": "P(global catastrophe | dangerous behavior)",
+          "lower": 0.755,
+          "upper": 1,
+          "spread": 0.245,
+          "midpoint": 1
+        }
+      ],
+      "quiz_flow_id": "expert",
+      "quiz_answers": [
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-continuous-learning-rag",
+            "expert-continuous-learning-tool-based"
+          ],
+          "question_id": "expert-continuous-learning"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-improvement-prompting",
+            "expert-self-improvement-coding",
+            "expert-self-improvement-synthetic-data",
+            "expert-self-improvement-rewrite-itself"
+          ],
+          "question_id": "expert-self-improvement"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-self-replication-biology",
+            "expert-self-replication-cellular-automata",
+            "expert-self-replication-software",
+            "expert-self-replication-3d-printing",
+            "expert-self-replication-von-neumann-probe"
+          ],
+          "question_id": "expert-self-replication"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-campaign-organisations-pauseai"
+          ],
+          "question_id": "expert-campaign-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-research-organisations-metr"
+          ],
+          "question_id": "expert-research-organisations"
+        },
+        {
+          "type": "multi-select",
+          "values": [],
+          "question_id": "expert-commentators"
+        },
+        {
+          "type": "multi-select",
+          "values": [
+            "expert-content-creators-rational-animations"
+          ],
+          "question_id": "expert-content-creators"
+        },
+        {
+          "type": "single",
+          "value": "expert-money-not-spending-enough",
+          "question_id": "expert-money-alignment"
+        }
+      ],
+      "gate_score": 29,
+      "gate_recommended_level": "expert",
+      "expert_verified": true,
+      "gate_answers": [
+        "paperclip-maximizer",
+        "attention-is-all-you-need",
+        "john-von-neumann",
+        "alan-turing",
+        "embedding",
+        "isaac-asimov",
+        "agent",
+        "latent-space",
+        "reward-hacking",
+        "training-data",
+        "overfitting",
+        "backpropagation",
+        "unsupervised-learning",
+        "hallucination"
+      ],
+      "visitor_key": "p256:i4jsXtlm6GpGoq9XfUMlvaffa794qLeby3OsWpczqWu8TL1reqSLkl_nhMxzSSKgrFLhdBUq6nYWiSFM7xWPUg",
+      "submit_count": 1,
+      "signed_payload": "pdoom/1|k=p256:i4jsXtlm6GpGoq9XfUMlvaffa794qLeby3OsWpczqWu8TL1reqSLkl_nhMxzSSKgrFLhdBUq6nYWiSFM7xWPUg|n=1|t=2026-12-02T01:25:51.274Z|m=0.1846478290704044|lo=0|hi=0.8023034585914839|p10=0.02390915744889955|p90=0.38212521004963623|f=0.6426926775460602:0.76,0.2873034585914839:0.515,1:0.245|q=expert|g=29",
+      "signature": "6sg6R2-3_KjK_gUhPI3d2rsuXPlquntd2dyfoDZur7IDUrHZhCSulRrVmMHf7d7ZWwZ_2js_szV2XT6QEBX40Q",
+      "page_version": "63bea5e3fa5043423e6483ea373a689675e69b92",
+      "calibration": {
+        "flow": "expert",
+        "spread": 49.7,
+        "midpoint": 70.1,
+        "applied_at": "2026-12-02T01:23:49.881Z",
+        "per_factor": 88.8
       }
     }
   ]
