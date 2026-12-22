@@ -233,6 +233,43 @@
     As with the other mathematics exhibits, a proof is output a machine can check;
     most valuable work is not.
 
+- id: openai-birch-swinnerton-dyer
+  link: powerfulAi
+  title: "A third Millennium Prize problem: OpenAI's proof of the Birch and Swinnerton-Dyer rank conjecture"
+  date: 2026-12
+  what: >
+    On 19 December 2026 OpenAI added an 896-page paper to its public collection of
+    machine-written mathematics, stating: "We prove that for every elliptic curve E/Q
+    the rank of E(Q) equals the order of vanishing of L(E, s) at 1." In plainer terms,
+    a function built by counting an equation's solutions prime by prime reveals how
+    many independent rational solutions the equation has. OpenAI credit the collection
+    to "an unnamed internal OpenAI model". A Lean proof of about two million lines came
+    with it. By the next day Andrew Sutherland of MIT, working with Claude Code, had
+    rechecked the exported proof on isolated machines with several independent
+    checkers, and every check passed. It follows claimed solutions of the
+    Navier–Stokes problem in September and the Riemann hypothesis in November.
+  source:
+    label: OpenAI, On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ
+    url: https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026
+  source2:
+    label: OpenAI, scope of the Lean formalization
+    url: https://github.com/openai/math/blob/main/lean/docs/386.md
+  source3:
+    label: Andrew Sutherland, verification report for the Lean proof (MIT)
+    url: https://math.mit.edu/~drew/openai-bsd/
+  source4:
+    label: Clay Mathematics Institute, the problem's page
+    url: https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/
+  limits: >
+    Checked by machine, not yet understood or adjudicated: on 22 December the Clay
+    Institute still listed the problem as "Unsolved". The proof covers the rank
+    equality, which the paper says is the prize problem as formulated for the Clay
+    Institute; the refined conjecture, which also predicts a leading coefficient, is
+    not settled in general. OpenAI describe the collection as "raw research data,
+    rather than polished academic papers", and the pages cited here do not say how much
+    computing this result took or what part people played in it. As with the other
+    mathematics exhibits, a proof is output a machine can check; most valuable work is not.
+
 # --------------------------------------------------------- dangerous behavior
 
 - id: openai-hugging-face-intrusion
