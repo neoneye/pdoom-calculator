@@ -1,0 +1,47 @@
+<script>
+  // Where the visit came from. Runs on every page with the shared layout, because
+  // a visitor who lands on the statistics and clicks through to the calculator
+  // arrives there with this site as the referrer. The first page of the visit
+  // notes its arrival in sessionStorage, which belongs to the tab and goes with
+  // it, and the calculator sends that note along as `origin.first`.
+  //
+  // Only the host of the referring page is kept, never its path or query, which
+  // can carry search terms or private ids. `cohort` and `utm_source` are tags a
+  // shared link may carry (?cohort=newsletter).
+  window.pdoomArrival = (function () {
+    var KEY = 'pdoom-first-arrival-v1';
+    function tag(value) {
+      return String(value || '').toLowerCase().replace(/[^a-z0-9_.-]/g, '').slice(0, 40) || null;
+    }
+    function host(value) {
+      return typeof value === 'string' ? value.slice(0, 100) || null : null;
+    }
+    var now = { referrer: null, cohort: null, utm_source: null };
+    try {
+      if (document.referrer) now.referrer = host(new URL(document.referrer).host);
+    } catch (error) {}
+    try {
+      var params = new URLSearchParams(window.location.search);
+      now.cohort = tag(params.get('cohort'));
+      now.utm_source = tag(params.get('utm_source'));
+    } catch (error) {}
+
+    var first = null;
+    try {
+      var saved = JSON.parse(sessionStorage.getItem(KEY));
+      if (saved && typeof saved === 'object') {
+        first = { referrer: host(saved.referrer), cohort: tag(saved.cohort), utm_source: tag(saved.utm_source) };
+      }
+    } catch (error) {}
+    // Coming from this site with no note means the first page did not leave one
+    // (a report, or a link opened in a new tab). That stays null: not known.
+    var fromHere = now.referrer === window.location.host && !now.cohort && !now.utm_source;
+    if (!first && !fromHere) {
+      first = { referrer: now.referrer, cohort: now.cohort, utm_source: now.utm_source };
+      try {
+        sessionStorage.setItem(KEY, JSON.stringify(first));
+      } catch (error) {}
+    }
+    return { referrer: now.referrer, cohort: now.cohort, utm_source: now.utm_source, first: first };
+  })();
+</script>

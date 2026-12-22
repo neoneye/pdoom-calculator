@@ -41,7 +41,10 @@ were built to expose.
   let the curious find the split in the reports. The mock is kept for the
   cards, the sentence under them, and the table.
 
-### 1.2 Record where each visitor came from
+### ~~1.2 Record where each visitor came from~~
+
+**Shipped 19 November 2026** as the `origin` column (`database.md`). Since
+22 December 2026 it also keeps where the visit began, in `origin.first`.
 
 August's submissions arrived in three bursts with medians of 70%, 95% and 33%;
 September's are steadier and lower. Each burst looks like one link posted in

@@ -127,14 +127,27 @@ kept it after several gestures put the number back where the page had it.
 `origin` records where the visit came from, read once when the page loads:
 
 ```json
-{"referrer": "news.ycombinator.com", "cohort": null, "utm_source": null,
+{"referrer": "neoneye.github.io", "cohort": null, "utm_source": null,
+ "first": {"referrer": "news.ycombinator.com", "cohort": null, "utm_source": null},
  "tz": "Europe/Copenhagen", "tz_offset": 60, "lang": "da-DK", "langs": ["da-DK", "en"]}
 ```
 
 `referrer` is the host of the referring page only, never its path or query, and is
 the site's own host when the visitor arrived from another page here. `cohort` and
 `utm_source` come from the link (`?cohort=newsletter`), lower-cased and limited to
-`a-z 0-9 _ . -`, 40 characters. `tz` is the browser's IANA zone, `tz_offset` minutes
+`a-z 0-9 _ . -`, 40 characters.
+
+`first`, added on 22 Dec 2026 (no migration: it is a key inside the column), is the
+same three values for the page where the visit began, so a visitor who landed on the
+statistics and clicked through to the calculator keeps their outside source. Every
+page with the shared layout notes its arrival in the tab's `sessionStorage` if there
+is no note yet; the note never leaves the browser except in a submission, and goes
+when the tab does. All three `null` inside `first` means the visit began without a
+referrer. `first` itself `null` means the start is not known: the visitor came from
+a page that leaves no note (the reports), or opened the calculator in a new tab.
+Rows before that date have no `first` key.
+
+`tz` is the browser's IANA zone, `tz_offset` minutes
 east of UTC, `lang` and `langs` the browser's language settings (at most three).
 The table is publicly readable, and the note beside the submit button says only
 that answers join a public dataset; this file is where the stored fields are
@@ -211,5 +224,5 @@ CREATE POLICY "Allow anonymous reads"
 | `signed_payload` | text | The exact string the signature covers. Stored verbatim so verification never has to reconstruct it. |
 | `signature` | text | base64url of the raw 64-byte r‖s ECDSA signature over `signed_payload`. |
 | `interaction` | jsonb | Gesture counts per slider since the last proposal, reset or submission: `{since, first_ms, last_ms, factors: [{key, knob, track, keys, spread}]}`. Not covered by the signature. `null` before 19 Nov 2026. |
-| `origin` | jsonb | Where the visit came from: `{referrer, cohort, utm_source, tz, tz_offset, lang, langs}`. Referrer is a host only. Not covered by the signature. `null` before 19 Nov 2026. |
+| `origin` | jsonb | Where the visit came from: `{referrer, cohort, utm_source, first, tz, tz_offset, lang, langs}`, where `first` is `{referrer, cohort, utm_source}` for the page where the visit began. Referrer is a host only. Not covered by the signature. `null` before 19 Nov 2026. |
 | `page_version` | text | The commit the page was built from (`site.github.build_revision`). Pins the option list, term list and quiz the row was answered on. Not covered by the signature. `null` before 2 Sep 2026. |

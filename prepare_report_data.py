@@ -418,13 +418,21 @@ def gesture_fields(s):
     return {"ix": [[by_key[k][g] for g in ("knob", "track", "keys", "spread")] for k in FACTOR_KEYS], "ixt": secs}
 
 
+SITE_HOST = "neoneye.github.io"  # the referrer of a visitor who clicked through from another page here
+
+
 def origin_fields(s):
     """Where the visit came from: the link's own tag if it has one, else the referring
-    host, else "". Timezone and language stay out of the report's data on purpose:
-    beside a level and a number they say more about one visitor than a chart needs."""
+    host, else "". When the calculator was reached from another page here, the first
+    arrival of the visit is used instead, if the row has one (since 22 Dec 2026).
+    Timezone and language stay out of the report's data on purpose: beside a level and
+    a number they say more about one visitor than a chart needs."""
     o = s.get("origin")
     if not isinstance(o, dict):
         return {}
+    tagged = o.get("cohort") or o.get("utm_source")
+    if not tagged and o.get("referrer") == SITE_HOST and isinstance(o.get("first"), dict):
+        o = o["first"]
     return {"src": o.get("cohort") or o.get("utm_source") or o.get("referrer") or ""}
 
 
