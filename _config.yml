@@ -22,6 +22,7 @@ plugins:
 # the reports link to them.
 exclude:
   - README.md
+  - AGENTS.md
   - database.md
   - prepare_report_data.py
   - requirements.txt
