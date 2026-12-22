@@ -88,7 +88,7 @@ permalink: /stats/
   const SUPABASE_URL = window.SUPABASE_URL;
   const SUPABASE_ANON_KEY = window.SUPABASE_ANON_KEY;
     const SUBMISSIONS_TABLE = 'submissions';
-    const MAX_ROWS = 500;
+    const PAGE_ROWS = 500; // rows per request; the page asks again until it has them all
 
     let supabaseClient = null;
     let factorChartInstance = null;
@@ -152,26 +152,34 @@ permalink: /stats/
     async function fetchSubmissions() {
       if (!supabaseClient) return [];
 
-      const { data, error } = await supabaseClient
-        .from(SUBMISSIONS_TABLE)
-        // Every column the report reads: the quiz answers, the expert-check verdict,
-        // the signed visitor identity and the number the quiz proposed. The gate and
-        // identity columns are null on rows from before 19 Aug 2026 and on any path
-        // that never met the check; calibration is null before 12 Sep 2026.
-        // interaction and origin, null before 19 Nov 2026, are here for the export.
-        .select('submitted_at, summary, factors, quiz_flow_id, quiz_answers, ' +
-                'gate_score, gate_recommended_level, expert_verified, gate_answers, ' +
-                'visitor_key, submit_count, signed_payload, signature, page_version, calibration, ' +
-                'interaction, origin')
-        .order('submitted_at', { ascending: true })
-        .limit(MAX_ROWS);
+      const rows = [];
+      while (true) {
+        const { data, error } = await supabaseClient
+          .from(SUBMISSIONS_TABLE)
+          // Every column the report reads: the quiz answers, the expert-check verdict,
+          // the signed visitor identity and the number the quiz proposed. The gate and
+          // identity columns are null on rows from before 19 Aug 2026 and on any path
+          // that never met the check; calibration is null before 12 Sep 2026.
+          // interaction and origin, null before 19 Nov 2026, are here for the export.
+          .select('submitted_at, summary, factors, quiz_flow_id, quiz_answers, ' +
+                  'gate_score, gate_recommended_level, expert_verified, gate_answers, ' +
+                  'visitor_key, submit_count, signed_payload, signature, page_version, calibration, ' +
+                  'interaction, origin')
+          // id settles the order of equal timestamps, so no row is skipped or repeated
+          // between two requests.
+          .order('submitted_at', { ascending: true })
+          .order('id', { ascending: true })
+          .range(rows.length, rows.length + PAGE_ROWS - 1);
 
-      if (error) {
-        console.error('Supabase query failed', error);
-        setStatus('Failed to load stats. Please try again later.', 'error');
-        return [];
+        if (error) {
+          console.error('Supabase query failed', error);
+          setStatus('Failed to load stats. Please try again later.', 'error');
+          return [];
+        }
+        const page = Array.isArray(data) ? data : [];
+        rows.push(...page);
+        if (page.length < PAGE_ROWS) return rows;
       }
-      return Array.isArray(data) ? data : [];
     }
 
     function aggregateFactors(rows) {

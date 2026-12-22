@@ -45,7 +45,7 @@ def fetch(url, key):
     rows, offset = [], 0
     while True:
         req = urllib.request.Request(
-            f"{url}/rest/v1/submissions?select={SELECT}&order=submitted_at.asc&limit={PAGE}&offset={offset}",
+            f"{url}/rest/v1/submissions?select={SELECT}&order=submitted_at.asc,id.asc&limit={PAGE}&offset={offset}",
             headers={"apikey": key, "Authorization": f"Bearer {key}"})
         with urllib.request.urlopen(req, timeout=60) as resp:
             page = json.load(resp)
