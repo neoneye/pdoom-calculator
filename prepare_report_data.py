@@ -390,6 +390,9 @@ def load_rows(submissions):
             # Seconds between the quiz applying its proposal and the submit press, on
             # rows that stored the proposal (since 12 Sep 2026); None otherwise.
             "dw": dwell_seconds(s),
+            # Slider gestures and visit origin, on rows since 19 Nov 2026 only.
+            **gesture_fields(s),
+            **origin_fields(s),
         })
     rows.sort(key=lambda r: r["t"])
     return rows
@@ -401,6 +404,28 @@ def dwell_seconds(s):
     if not isinstance(cal, dict) or not cal.get("applied_at"):
         return None
     return round((_parse_ts(s["submitted_at"]) - _parse_ts(cal["applied_at"])).total_seconds(), 1)
+
+
+def gesture_fields(s):
+    """What the visitor did to the sliders after the proposal was set: ``ix`` holds
+    [knob, track, keys, spread] counts per link, in FACTOR_KEYS order, and ``ixt`` the
+    seconds to the first and the last gesture (None when nothing was touched)."""
+    ix = s.get("interaction")
+    if not isinstance(ix, dict):
+        return {}
+    by_key = {f["key"]: f for f in ix["factors"]}
+    secs = [None if ix.get(k) is None else round(ix[k] / 1000, 1) for k in ("first_ms", "last_ms")]
+    return {"ix": [[by_key[k][g] for g in ("knob", "track", "keys", "spread")] for k in FACTOR_KEYS], "ixt": secs}
+
+
+def origin_fields(s):
+    """Where the visit came from: the link's own tag if it has one, else the referring
+    host, else "". Timezone and language stay out of the report's data on purpose:
+    beside a level and a number they say more about one visitor than a chart needs."""
+    o = s.get("origin")
+    if not isinstance(o, dict):
+        return {}
+    return {"src": o.get("cohort") or o.get("utm_source") or o.get("referrer") or ""}
 
 
 def monthly_aggregates(rows):
@@ -1381,6 +1406,25 @@ def print_dwell_summary(rows, out=sys.stderr):
               f"median movers {statistics.median(mv) * 100:.0f}%", file=out)
 
 
+def print_gesture_summary(rows, out=sys.stderr):
+    watched = [r for r in rows if r.get("ix") and r["mv"] is not None and not r["rep"]]
+    if not watched:
+        return
+    curve = lambda r: sum(sum(link[:3]) for link in r["ix"])
+    band = lambda r: sum(link[3] for link in r["ix"])
+    kept = [r for r in watched if r["mv"] is False]
+    print(f"slider gestures: {len(watched)} rows; {len(kept)} kept, of which "
+          f"{sum(not curve(r) and not band(r) for r in kept)} touched nothing, "
+          f"{sum(not curve(r) and band(r) > 0 for r in kept)} only the band, "
+          f"{sum(curve(r) > 0 for r in kept)} moved a curve and put it back", file=out)
+    print(f"  curve moved, per link: {[sum(sum(r['ix'][i][:3]) > 0 for r in watched) for i in range(3)]}", file=out)
+    sources = {}
+    for r in rows:
+        if "src" in r:
+            sources[r["src"] or "(none)"] = sources.get(r["src"] or "(none)", 0) + 1
+    print(f"visit origin: {dict(sorted(sources.items(), key=lambda kv: -kv[1]))}", file=out)
+
+
 def print_film_summary(titles, beginners, out=sys.stderr):
     med = statistics.median
     if not beginners:
@@ -1601,6 +1645,7 @@ def main():
         print_summary(rows)
         print_level_month_summary(data["monthsByLevel"])
         print_dwell_summary(rows)
+        print_gesture_summary(rows)
         print_film_summary(titles, beginners)
         print_risk_summary(beginners)
         print_flow_summary(data["flows"], expert_q, experts)
