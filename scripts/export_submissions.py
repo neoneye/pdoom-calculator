@@ -21,12 +21,14 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGE = 500  # rows per request; the export pages through until a short page comes back
 SELECT = ("submitted_at,summary,factors,quiz_flow_id,quiz_answers,"
           "gate_score,gate_recommended_level,expert_verified,gate_answers,"
-          "visitor_key,submit_count,signed_payload,signature,page_version,calibration")
+          "visitor_key,submit_count,signed_payload,signature,page_version,calibration,"
+          "interaction,origin")
 # Written only when set, in this order, so old rows stay as compact as they were
 # and a missing key means "never recorded", not "recorded null".
 OPTIONAL = ["quiz_flow_id", "quiz_answers", "gate_score", "gate_recommended_level",
             "expert_verified", "gate_answers", "visitor_key", "submit_count",
-            "signed_payload", "signature", "page_version", "calibration"]
+            "signed_payload", "signature", "page_version", "calibration",
+            "interaction", "origin"]
 
 
 def read_config():
